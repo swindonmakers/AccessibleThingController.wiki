@@ -8,13 +8,14 @@ This page is a proposal for how the machine access controller should be.
    2. For a set length of time after the card has been removed from the reader
       1. allow user to powerdown early
       2. allow user to extend time
+      3. beep / alert user before time runs out
 (4. Privileged users to register another user as having been inducted on the machine via a webpage on the access server)
 
 ## Hardware
 * Relay? or Solid State Relay?
 * ESP8266  (+ ProMini, if ESP isn't reliable enough on it's own)
 * RFID Reader
-* User interface: RGB LED + button
+* User interface: RGB LED + button + buzzer
 * 3.3v / 5v DC power source
 
 ## Enclosure
