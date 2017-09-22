@@ -9,7 +9,7 @@ This page is a proposal for how the machine access controller should be.
       1. allow user to powerdown early
       2. allow user to extend time
       3. beep / alert user before time runs out
-(4. Privileged users to register another user as having been inducted on the machine via a webpage on the access server)
+4. (Privileged users to register another user as having been inducted on the machine via a webpage on the access server)
 
 ## Hardware
 * Relay? or Solid State Relay?
